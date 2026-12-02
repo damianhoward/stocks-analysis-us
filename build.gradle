@@ -35,7 +35,7 @@ dependencies {
     implementation 'org.flywaydb:flyway-database-postgresql'
 
     // Database Driver
-    implementation 'org.postgresql:postgresql:42.7.14'
+    implementation 'org.postgresql:postgresql:42.7.15'
 
     // Test dependencies
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
